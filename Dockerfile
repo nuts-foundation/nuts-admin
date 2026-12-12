@@ -30,7 +30,7 @@ RUN CGO_ENABLED=0 GOOS=$TARGETOS GOARCH=$TARGETARCH go build -ldflags="-w -s" -o
 #
 # Runtime
 #
-FROM alpine:3.24
+FROM alpine:3.25
 RUN apk -U upgrade --no-cache
 RUN mkdir /app && cd /app
 WORKDIR /app
