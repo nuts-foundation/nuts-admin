@@ -11,12 +11,12 @@ require (
 	github.com/markbates/goth v1.82.0
 	github.com/nuts-foundation/go-did v0.22.2
 	github.com/nuts-foundation/go-nuts-client v0.3.4
-	github.com/oapi-codegen/runtime v1.9.1
+	github.com/oapi-codegen/runtime v1.10.0
 	github.com/quasoft/memstore v0.0.0-20191010062613-2bce066d2b0b
 	github.com/rs/zerolog v1.35.1
 	github.com/spf13/pflag v1.1.0
 	github.com/stretchr/testify v1.12.1
-	golang.org/x/crypto v0.59.0
+	golang.org/x/crypto v0.60.0
 )
 
 require (
