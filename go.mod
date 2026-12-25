@@ -9,14 +9,14 @@ require (
 	github.com/labstack/echo/v4 v4.16.6
 	github.com/lestrrat-go/jwx v1.2.31
 	github.com/markbates/goth v1.82.0
-	github.com/nuts-foundation/go-did v0.22.4
+	github.com/nuts-foundation/go-did v0.23.0
 	github.com/nuts-foundation/go-nuts-client v0.3.5
 	github.com/oapi-codegen/runtime v1.10.0
 	github.com/quasoft/memstore v0.0.0-20191010062613-2bce066d2b0b
 	github.com/rs/zerolog v1.35.1
 	github.com/spf13/pflag v1.1.0
 	github.com/stretchr/testify v1.12.1
-	golang.org/x/crypto v0.61.0
+	golang.org/x/crypto v0.62.0
 )
 
 require (
@@ -64,7 +64,7 @@ require (
 	go.yaml.in/yaml/v3 v3.0.5 // indirect
 	go.yaml.in/yaml/v4 v4.0.0 // indirect
 	golang.org/x/mod v0.43.0 // indirect
-	golang.org/x/net v0.64.0 // indirect
+	golang.org/x/net v0.65.0 // indirect
 	golang.org/x/oauth2 v0.27.0 // indirect
 	golang.org/x/sync v0.25.0 // indirect
 	golang.org/x/sys v0.51.0 // indirect
